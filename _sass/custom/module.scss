@@ -29,7 +29,7 @@
     }
 
     @include mq(lg) {
-      grid-template-columns: 1fr 7fr;
+      grid-template-columns: 13rem 1fr;
     }
 
     %module-item {
@@ -62,6 +62,27 @@
       &::after {
         content: ":";
       }
+    }
+
+    // Weeks: label at left, divider line only where a new week starts
+    >dt,
+    >dt + dd {
+      border-top-color: transparent;
+    }
+
+    >dt {
+      white-space: nowrap;
+    }
+
+    >dt:has(.wk),
+    >dt:has(.wk) + dd {
+      border-top-color: $border-color;
+    }
+
+    .wk {
+      color: $perf-blue;
+      float: left;
+      margin-right: $sp-3;
     }
 
     >dd {

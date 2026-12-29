@@ -1,48 +1,43 @@
 ---
-title: Control-Theoretic Safety Foundations
+title: "Foundations I: Safe Decision-Making & Robustness"
 ---
 
-Jan. 12
-: Course Overview  &nbsp; [[Slides]](./assets/pdfs/Lecture0_intro.pdf)
-  : [Syllabus](https://abajcsy.github.io/embodied-ai-safety/syllabus/)
-
-Jan. 14
-: Sequential Decision-Making &nbsp; [[Notes]](./assets/pdfs/Lecture1_sequential_decision_making.pdf)
-  : Ch. 17 [Russel & Norvig](https://people.engr.tamu.edu/guni/csce625/slides/AI.pdf), Ch. 1.1 [Bertsekas](https://eclass.uoa.gr/modules/document/file.php/DI437/Reinforcement_Learning_Bertsekas_Draft.pdf) 
-
-
-Jan. 19
+**Wk 1**{: .wk} Mon, Jan 18
 : **No Class**{: .label .label-purple} MLK Day
   : 
 
-Jan. 21
-: Why is Safe Control Hard and What are Safety Filters? &nbsp; [[Notes]](./assets/pdfs/Lecture2_safety_filtering.pdf)
-  : [Data-Driven Safety Filters](https://hybrid-robotics.berkeley.edu/publications/CSM2023_Safety_Filters.pdf), [Model Predictive Sheilding](https://arxiv.org/abs/1905.10691)
-  <!-- [Safety & Liveness of Filters](https://arxiv.org/pdf/2312.15347)  -->
-  <!-- **HW #1 Out**{: .label .label-default} -->
+Wed, Jan 20
+: Overview + What is Embodied AI Safety?
+  : [Rethinking Safety for Generalist Robots](https://arxiv.org/abs/2609.06326)
 
+**Wk 2**{: .wk} Mon, Jan 25
+: Refresh: Sequential Decision Making
+  : Ch. 17 [Russel & Norvig](https://people.engr.tamu.edu/guni/csce625/slides/AI.pdf), Ch. 1.1 [Bertsekas](https://eclass.uoa.gr/modules/document/file.php/DI437/Reinforcement_Learning_Bertsekas_Draft.pdf) 
 
-Jan. 26
-: Safety Filter Synthesis I &nbsp; [[Notes]](./assets/pdfs/Lecture3-4_safety_filter_synthesis.pdf)
-  : [HJ Reachability Overview](https://arxiv.org/abs/1709.07523), [HJ Viscosity Solution](https://arxiv.org/abs/1410.6445)
+Wed, Jan 27
+: Why Safety Is Hard? Safety Filters and CBFs
+  : [Summary Paper on Safety Filters](https://hybrid-robotics.berkeley.edu/publications/CSM2023_Safety_Filters.pdf)
 
-
-Jan. 28
-: Safety Filter Synthesis II
+**Wk 3**{: .wk} Mon, Feb 1
+: Hamilton-Jacobi (HJ) Reachability
   : 
-<!-- &nbsp; [[Notes]](./assets/pdfs/Lecture4_synthesis_and_robust_safety.pdf) -->
 
-Feb. 2
-: Robust Safety &nbsp; [[Notes]](./assets/pdfs/Lecture4-5_robust_safety_I.pdf)
-  : [Differential Games](https://www.rand.org/content/dam/rand/pubs/research_memoranda/2008/RM1391.pdf), [HJ Reach-Avoid Games I](https://www.cs.ubc.ca/~mitchell/Papers/publishedIEEEtac05.pdf), [HJ Reach-Avoid Games II](https://arxiv.org/pdf/0911.4625)
-<!-- &nbsp; [[Notes]](./assets/pdfs/Lecture5_robust_safety_II.pdf) -->
+Wed, Feb 3
+: Scaling Safety Filters
+  : [Discounted Reachability](https://ieeexplore.ieee.org/document/8794107), [DeepReach](https://arxiv.org/pdf/2011.02082), [Latent Safety](https://arxiv.org/abs/2502.00935)
 
-Feb. 4
-: Robust Safety II &nbsp; [[Notes]](./assets/pdfs/Lecture4-5_robust_safety_I.pdf)
-  : **HW #1 Due**{: .label .label-default} 
-<!-- &nbsp; [[Notes]](./assets/pdfs/Lecture6_computational_frameworks.pdf)  -->
+**Wk 4**{: .wk} Mon, Feb 8
+: Game Theory Introduction
+  : 
 
-Feb. 9
-: **Guest Lecture**{: .label .label-green} Modern Computation I [(Kensuke Nakamura)](https://kensukenk.github.io/) &nbsp; [[Notes]](./assets/pdfs/Lecture7_computation_KEN.pdf) [[Google Colab]](https://colab.research.google.com/drive/1D0IKfXkvjfLHtl-JhDrMFD4mdQxX_ZET?usp=sharing)
-  : [Discounted Reachability](https://ieeexplore.ieee.org/document/8794107), [DeepReach](https://arxiv.org/pdf/2011.02082), [ISAACS](https://arxiv.org/abs/2212.03228)
-<!-- &nbsp; [[Notes]](./assets/pdfs/Lecture6_computational_frameworks.pdf)  -->
+Wed, Feb 10
+: Robust Safety Filters
+  : [ISAACS](https://arxiv.org/abs/2212.03228), [Latent Disturbances](https://arxiv.org/abs/2610.07599)
+
+Fri, Feb 12
+: **Project Proposal Due (11:59pm ET)**{: .label .label-red}
+  : 
+
+**Wk 5**{: .wk} Mon, Feb 15
+: Adversarial Robustness of Policies
+  : 
