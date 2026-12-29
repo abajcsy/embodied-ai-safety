@@ -22,7 +22,7 @@ Safety is a nuanced concept. For embodied systems, like robots, we commonly equa
 In this graduate seminar class, we study the question of if (and how) modern artificial intelligence (AI) models (e.g., deep neural trajectory predictors, large vision-language models, and latent world models) can be harnessed to unlock new avenues for generalizing safety to the open world. From a foundations perspective, we study safety methods from two complementary communities: control theory (which enables the computation of safe decisions) and machine learning (which enables uncertainty quantification and anomaly detection). Throughout the class, there will be several guest lectures from experts in the field. Students will practice essential research skills including reviewing papers, writing project proposals, and technical communication.
 
 ## Logistics
-- **Title**: Embodied Artificial Intelligence Safety, Spring 2026
+- **Title**: Embodied Artificial Intelligence Safety, Spring 2027
 - **Course Number**: 16-886
 - **Lecture**: 11:00AM--12:20PM EST, Mon & Wed
 - **Location**: GHC 4215

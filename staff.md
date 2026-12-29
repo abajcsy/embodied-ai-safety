@@ -17,7 +17,7 @@ description: A listing of all the course staff members.
 {% assign num_teaching_assistants = teaching_assistants | size %}
 {% if num_teaching_assistants != 0 %}
 
-## Teaching Assistant
+## Teaching Assistant(s)
 
 {% for staffer in teaching_assistants %}
 {{ staffer }}

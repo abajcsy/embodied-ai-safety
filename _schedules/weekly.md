@@ -32,15 +32,6 @@ schedule:
         start: 11:00 AM
         end: 12:20 PM
         location: GHC 4215
-      - name: Office Hours (Andrea)
-        start: 12:20 PM
-        end: 1:20 PM
-        location: NSH 4629
   - name: Thursday
-    events:
-      - name: Office Hours (Junwon)
-        start: 3:30 PM
-        end: 4:30 PM
-        location: NSH 4513
   - name: Friday
 ---

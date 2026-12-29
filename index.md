@@ -8,7 +8,7 @@ seo:
 ---
 
 # Embodied Artificial Intelligence Safety 
-Spring 2026. 16-886. Monday / Wednesday 11:00-12:20. GHC 4215.
+Spring 2027. 16-886. Monday / Wednesday 11:00-12:20. GHC 4215.
 
 ![Image](/assets/images/front-fig2.png)
 
@@ -53,13 +53,19 @@ The course is open to graduate students and advanced undergraduates. While there
 
 </figure>
 
-## Teaching Assistant 
+## Teaching Assistant(s)
 
 <figure style="display: inline-flex;">
 
 <figure>
-<img src="/embodied-ai-safety/assets/images/js.jpg" alt="Avatar" style="width:200px; height:auto; object-fit: cover; border-radius:50%; padding:20px;">
-<figcaption style="text-align: center;"><a href="https://junwon.me/"><button type="button" name="button" class="btn">Junwon Seo</button>
+<img src="/embodied-ai-safety/assets/images/kn.jpg" alt="Avatar" style="width:200px; height:auto; object-fit: cover; border-radius:50%; padding:20px;">
+<figcaption style="text-align: center;"><a href="https://kensukenk.github.io/"><button type="button" name="button" class="btn">Kensuke Nakamura</button>
+</a></figcaption>
+</figure>
+
+<figure>
+<img src="/embodied-ai-safety/assets/images/dg.jpg" alt="Avatar" style="width:200px; height:auto; object-fit: cover; border-radius:50%; padding:20px;">
+<figcaption style="text-align: center;"><a href="https://dv-fenix.github.io/"><button type="button" name="button" class="btn">Divyam Goel</button>
 </a></figcaption>
 </figure>
 
