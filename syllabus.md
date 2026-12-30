@@ -17,9 +17,10 @@ description: Course policies.
 
 ## Overview
 
-Safety is a nuanced concept. For embodied systems, like robots, we commonly equate safety with collision-avoidance. But out in the “open world” it can be much more: for example, a safe mobile manipulator should understand when it is not confident about a requested task and understand that areas roped off by caution tape should never be breached.  However, designing systems with such a nuanced understanding is an outstanding challenge, especially in the era of large robot behavior models.
+Safety is a nuanced concept. For embodied systems, like robots, we commonly equate safety with collision-avoidance. But out in the "open world" it can be much more: for example, a safe mobile manipulator should understand when it is not confident about a requested task and understand that areas roped off by caution tape should never be breached. However, designing systems with such a nuanced understanding is an outstanding challenge, especially in the era of large robot behavior models.
 
-In this graduate seminar class, we study the question of if (and how) modern artificial intelligence (AI) models (e.g., deep neural trajectory predictors, large vision-language models, and latent world models) can be harnessed to unlock new avenues for generalizing safety to the open world. From a foundations perspective, we study safety methods from two complementary communities: control theory (which enables the computation of safe decisions) and machine learning (which enables uncertainty quantification and anomaly detection). Throughout the class, there will be several guest lectures from experts in the field. Students will practice essential research skills including reviewing papers, writing project proposals, and technical communication.
+In this graduate class, we study the question of if (and how) the rise of modern artificial intelligence (AI) models (e.g., vision-language/vision-language-action models, latent world models, agents) can be harnessed to unlock new avenues for generalizing safety to the open world. From a foundations perspective, we study safety methods from two complementary communities: *control theory* (which enables the computation of safe and robust decisions) and *machine learning* (which enables uncertainty quantification, anomaly detection, and alignment with human preferences). We then turn to frontier questions about these models themselves: how to interpret and steer them, evaluate and stress-test them, secure them against attacks, and reason about catastrophic risk. Throughout the class, there will also be several guest lectures from experts in the field. Students will practice essential research skills including reviewing papers, debating research ideas, writing project proposals, and technical communication.
+
 
 ## Logistics
 - **Title**: Embodied Artificial Intelligence Safety, Spring 2027
@@ -29,7 +30,7 @@ In this graduate seminar class, we study the question of if (and how) modern art
 - **Office Hours**: Please see "Schedule" tab
 
 ## Prerequisites
-The course is open to graduate students and advanced undergraduates. While there are no strict prerequisites, familiarity with sequential decision-making (e.g., optimal control, reinforcement learning, markov decision processes, etc.), machine learning (e.g., supervised learning, deep learning), differential equations, optimization, and probability are highly encouraged. Experience with high-level programming languages like Python and machine learning tools like Pytorch / Tensorflow are also strongly encouraged. 
+The course is open to graduate students and advanced undergraduates. While there are no strict prerequisites, strong familiarity with sequential decision-making (e.g., optimal control, reinforcement learning, markov decision processes, etc.), machine learning (e.g., supervised learning, deep learning), differential equations, optimization, and probability are highly encouraged. Experience with high-level programming languages like Python and machine learning tools like Pytorch / Tensorflow are also strongly encouraged. 
 
 ## Textbooks
 There is no need buy any textbook for this course. We will provide lecture notes in this course. The following are companion textbooks that can provide useful further reading: 
@@ -76,42 +77,28 @@ Resources, we encourage you to contact them at [access@andrew.cmu.edu](access@an
 - **Email**: If you email your instructors, please include the substring "[EAIS Course]" to begin a meaningful subject line and have tried to resolve the issue appropriately otherwise. Please use your CMU email account.
 
 ## Grading
-This course will have no exams. Instead, grading will be broken down by the following categories, with maximal emphasis on a project that is completed throughout the semester.
+Grading will be broken down by the following categories:
 
 Percentage | Activity  | 
 ------|-----|
-10%| Attendance |
-25%| HW (3x) |
-5%| Paper Summaries |
-5%| Project Proposal |
-20%| Midterm Project Report (Report + Presentation) |
+5% | Participation | 
+10%| In-class Quizzes (5 total, but lowest is dropped) |
+20%| In-class Exam (1 total) |
+10%| Project Proposal |
+15%| Midterm Project (Report) |
 35%| Final Project (Report + Presentation) |
 
 
-- **Attendance**: We want students to attend lectures in person consistently. Students are permitted *2 unexcused absences*, no questions asked, before being docked.
-- **Homeworks**: This course will have a few Python implementation-based homeworks that allow you to apply techniques from the class.
-- **Paper Summaries & Discussions**: One goal we have for this course is for you to understand how to consume, explain, and critique research papers. 
-There will be several paper discussion days during which you will be assigned research papers to read. Paper discussions occur in-class. Before a paper discussion day, you are expected to complete all assigned readings and submit paper summaries to Canvas by **10am ET of the
-day the reading will be discussed.** The **paper summaries must answer the following questions:**
-1. What does safety "mean" in this work? 
-2. Does the notion of safety apply to a single component / model of the autonomy pipeline, or to the overall "system"? Justify. 
-3. What do you like about this work?
-
+- **Participation**: We want students to attend lectures in person consistently and participate. The participation grade will come from in-class activities and occassional surveys/polls/Q&A.
+- **Quizzes**: At the start of class, we will have a short (5 min) in-class quiz testing conceptual understanding of the material. These quizzes will take place during the first half of the class, during the foundations portion. There will be 5 quizzes in total, but the lowest is dropped.  
+<!-- - **Homeworks**: This course will have a few Python implementation-based homeworks that allow you to apply techniques from the class.-->
+- **Exam**: We will have one in-person written exam before Spring break and at the half-way point of class. The goal of this exam is to test your understanding of the fundamentals that underly the concepts from the class. 
 - **Project**: Students will engage in a semester-long research project related to the themes of the course before presenting them at the end of the semester. The class project can be either an exploration of an original research idea or a thorough literature review (∼ 50 relevant papers, organized so that it identifies gaps in the state of the art).
 **You must work in a group of min 2 and max 4 people. Explicit permission from Andrea must be granted if you want to work on an independent project.** To help you make progress throughout the semester, we have three check-points:
 	* *Project Proposal:* Early in the semester, students will submit a project proposal / pitch via Canvas. 
-	* *Midterm Project Check-in:* Midway through the semester, students will submit a mid-term report via Canvas and give an oral presentation in-class about the status of their project. 
+	* *Midterm Project:* Midway through the semester, students will submit a mid-term report via Canvas. 
 	* *Final Project:* The final project consists of an oral project presentation as well as a final project report of the length of a typical robotics or machine learning conference paper (6 pages).
 
-
-## Paper Discussion Days
-
-During paper discussion days, we will dive into two papers. During the
-very first discussion day, we will randomly assign you into groups that you will keep throughout
-the semester. On each paper discussion day, there will be a set of discussion topics we have
-generated for each of the papers. In your group, you will discuss the assigned topics. In each
-group, one person will be randomly assigned to be the group representative who, after the in-class discussion period, will come up and present on the group’s conclusions. The whole class
-will engage the presenter on their conclusions and takeaways. *(Note: this paper presentation structure is subject to change based on class size).*
 
 ## Health & Wellness
 Take care of yourself. Do your best to maintain a healthy lifestyle this semester by eating well, exercising, avoiding drugs and alcohol, getting enough sleep and taking some time to relax. This will help you achieve your goals and cope with stress.

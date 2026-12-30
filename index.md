@@ -33,7 +33,6 @@ In this graduate class, we study the question of if (and how) the rise of modern
 The course is open to graduate students and advanced undergraduates. While there are no strict prerequisites, strong familiarity with sequential decision-making, machine learning, optimization, and probability are highly encouraged. Experience with high-level programming languages like Python are also strongly encouraged.
 
 
-
 ## Schedule (Tentative) 
 
 {% for module in site.modules %}
