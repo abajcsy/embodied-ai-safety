@@ -7,7 +7,7 @@ seo:
   name: Embodied AI Safety 
 ---
 
-# Embodied Artificial Intelligence Safety 
+# Embodied AI Safety 
 Spring 2027. 16-886. Monday / Wednesday 11:00-12:20. GHC 4215.
 
 ![Image](/assets/images/front-fig2.png)
