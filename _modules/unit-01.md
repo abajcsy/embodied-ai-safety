@@ -23,7 +23,7 @@ Wed, Jan 27
   : 
 
 Wed, Feb 3
-: Scaling Safety Filters
+: **In-Class Lab**{: .label .label-yellow} Scaling Safety Filters
   : [Discounted Reachability](https://ieeexplore.ieee.org/document/8794107), [DeepReach](https://arxiv.org/pdf/2011.02082), [Latent Safety](https://arxiv.org/abs/2502.00935)
 
 **Wk 4**{: .wk} Mon, Feb 8

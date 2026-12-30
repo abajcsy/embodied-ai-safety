@@ -11,11 +11,11 @@ title: "Foundations II: Uncertainty & Alignment"
   : [Gentle Intro to Conformal](https://arxiv.org/abs/2107.07511), [Conformal Prediction (Prof. Tibshirani)](https://www.stat.berkeley.edu/~ryantibs/statlearn-s23/lectures/conformal.pdf)
 
 Wed, Feb 24
-: Alignment, Inverse Reinforcement Learning 
+: Alignment, Reward Inference 
   : 
 
 **Wk 7**{: .wk} Mon, Mar 1
-: Preference Modeling and RLHF
+: (Flex Day - TBA)
   : 
 
 Wed, Mar 3
