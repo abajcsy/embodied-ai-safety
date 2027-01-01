@@ -28,7 +28,7 @@ Wed, Mar 24
   : [Stanford CS221M](https://cs221m.github.io/)
 
 Wed, Mar 31
-: **Guest Lecture**{: .label .label-green} Probing & Activation Steering Embodied Policies / VLAs
+: **Guest Lecture**{: .label .label-green} Probing & Activation Steering Embodied Policies / VLAs ([Aiden Swann](https://aidenswann.com/))
   : [LogitLens + VLAs](https://arxiv.org/abs/2509.00328), [SAEs + VLAs](https://arxiv.org/abs/2603.19183), [Observing + Ctrling VLA Features](https://arxiv.org/abs/2603.05487), [Progress Probes](https://arxiv.org/abs/2610.31613)
 
 **Wk 12**{: .wk} Mon, Apr 5
